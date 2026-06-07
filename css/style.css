@@ -1,0 +1,762 @@
+/* ===== 变量与基础 ===== */
+:root {
+  --bg-deep: #0a0612;
+  --bg-card: #14101f;
+  --bg-elevated: #1c1628;
+  --border: #2a2040;
+  --gold: #c9a227;
+  --gold-light: #e8c84a;
+  --purple: #6b4c9a;
+  --purple-light: #9b7fd4;
+  --text: #e8dcc8;
+  --text-muted: #8a7a6a;
+  --danger: #c0392b;
+  --success: #27ae60;
+  --radius: 12px;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --font-display: 'Cinzel', 'Noto Serif SC', serif;
+  --font-body: 'Noto Serif SC', Georgia, serif;
+  --card-w: 100px;
+  --card-h: 157px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-deep);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(107, 76, 154, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(201, 162, 39, 0.08) 0%, transparent 50%);
+}
+
+/* ===== 免责声明 ===== */
+.disclaimer {
+  background: linear-gradient(90deg, rgba(192, 57, 43, 0.2), rgba(201, 162, 39, 0.15));
+  border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+  padding: 0.6rem 1.5rem;
+  font-size: 0.82rem;
+  text-align: center;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.disclaimer strong { color: var(--gold-light); }
+.disclaimer-icon { color: var(--gold); margin-right: 0.3rem; }
+
+/* ===== 加载 ===== */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-deep);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  gap: 1rem;
+  transition: opacity 0.4s;
+}
+
+.loading-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--border);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ===== 头部 ===== */
+.site-header {
+  padding: 1.5rem 2rem 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.header-inner { max-width: 900px; margin: 0 auto; }
+
+.logo {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  color: var(--gold);
+  letter-spacing: 0.15em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.logo-symbol { font-size: 1.2em; opacity: 0.8; }
+
+.tagline {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+  letter-spacing: 0.05em;
+}
+
+.history-btn {
+  position: absolute;
+  right: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ===== 主布局 ===== */
+.main-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
+  align-items: start;
+}
+
+/* ===== 控制面板 ===== */
+.control-panel { display: flex; flex-direction: column; gap: 1rem; }
+
+.panel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+}
+
+.panel-card h2 {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+#question {
+  width: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 0.8rem;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+#question:focus {
+  outline: none;
+  border-color: var(--purple-light);
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+
+/* 牌阵按钮 */
+.spread-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.spread-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8rem 0.6rem;
+  cursor: pointer;
+  color: var(--text);
+  font-family: var(--font-body);
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.spread-btn:hover {
+  border-color: var(--purple-light);
+  background: rgba(107, 76, 154, 0.15);
+}
+
+.spread-btn.active {
+  border-color: var(--gold);
+  background: rgba(201, 162, 39, 0.12);
+  box-shadow: 0 0 12px rgba(201, 162, 39, 0.2);
+}
+
+.spread-icon { font-size: 1.4rem; }
+.spread-name { font-size: 0.85rem; font-weight: 600; }
+.spread-desc { font-size: 0.7rem; color: var(--text-muted); }
+
+/* 按钮 */
+.actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.btn-primary, .btn-secondary {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--gold), #a07820);
+  color: #0a0612;
+  font-weight: 600;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(201, 162, 39, 0.4);
+}
+
+.btn-primary:disabled, .btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--purple-light);
+}
+
+.btn-text {
+  background: none;
+  border: none;
+  color: var(--purple-light);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: var(--font-body);
+  padding: 0.2rem 0;
+}
+
+.btn-text.danger { color: var(--danger); }
+.btn-text:hover { text-decoration: underline; }
+
+.btn-icon {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+.btn-icon:hover { color: var(--danger); background: rgba(192,57,43,0.1); }
+
+.status-text {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 0 0.5rem;
+  min-height: 1.2em;
+}
+
+.status-text.error { color: var(--danger); }
+
+/* ===== 牌桌区域 ===== */
+.reading-area { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.table-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  min-height: 400px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.table-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(107,76,154,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.deck-zone {
+  position: absolute;
+  left: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 2;
+}
+
+.deck-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
+.deck-area { width: var(--card-w); height: var(--card-h); position: relative; }
+
+.deck-stack { position: relative; width: 100%; height: 100%; }
+
+.deck-card {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.3s;
+}
+
+.deck-card svg { width: 100%; height: 100%; }
+
+.deck-stack.shuffling .deck-card {
+  animation: shuffleWiggle 0.3s ease-in-out infinite alternate;
+}
+
+.deck-stack.shuffling .deck-card:nth-child(odd) { animation-direction: alternate-reverse; }
+
+@keyframes shuffleWiggle {
+  0% { transform: translateY(0) rotate(-3deg) translateX(-5px); }
+  100% { transform: translateY(-8px) rotate(5deg) translateX(5px); }
+}
+
+/* 牌桌布局 */
+.card-table {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 120px;
+  min-height: 280px;
+}
+
+/* 三牌阵 */
+.spread-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding-left: 120px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 关系牌阵 */
+.spread-relationship {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.2rem;
+  padding-left: 120px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.spread-relationship .tarot-card-wrapper:nth-child(4) { grid-column: 1; }
+.spread-relationship .tarot-card-wrapper:nth-child(5) { grid-column: 3; }
+
+/* 凯尔特十字 */
+.spread-celtic {
+  display: grid;
+  grid-template-columns: repeat(5, var(--card-w));
+  grid-template-rows: repeat(5, auto);
+  gap: 0.8rem;
+  padding-left: 120px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.spread-celtic .tarot-card-wrapper:nth-child(1) { grid-column: 2; grid-row: 3; }
+.spread-celtic .tarot-card-wrapper:nth-child(2) { grid-column: 3; grid-row: 3; z-index: 1; }
+.spread-celtic .tarot-card-wrapper:nth-child(3) { grid-column: 2; grid-row: 4; }
+.spread-celtic .tarot-card-wrapper:nth-child(4) { grid-column: 2; grid-row: 2; }
+.spread-celtic .tarot-card-wrapper:nth-child(5) { grid-column: 2; grid-row: 1; }
+.spread-celtic .tarot-card-wrapper:nth-child(6) { grid-column: 2; grid-row: 5; }
+.spread-celtic .tarot-card-wrapper:nth-child(7) { grid-column: 4; grid-row: 5; }
+.spread-celtic .tarot-card-wrapper:nth-child(8) { grid-column: 4; grid-row: 4; }
+.spread-celtic .tarot-card-wrapper:nth-child(9) { grid-column: 4; grid-row: 3; }
+.spread-celtic .tarot-card-wrapper:nth-child(10) { grid-column: 4; grid-row: 2; }
+
+/* 单张 */
+.spread-single {
+  justify-content: center;
+  padding-left: 120px;
+}
+
+/* ===== 塔罗牌 ===== */
+.tarot-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tarot-card-wrapper.dealing {
+  animation: dealIn 0.5s ease-out both;
+}
+
+@keyframes dealIn {
+  from { opacity: 0; transform: translateX(-80px) translateY(20px) scale(0.8); }
+  to { opacity: 1; transform: none; }
+}
+
+.card-position-label {
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.tarot-card {
+  width: var(--card-w);
+  height: var(--card-h);
+  perspective: 800px;
+  position: relative;
+  cursor: default;
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-face svg { width: 100%; height: 100%; display: block; }
+
+.card-back { transform: rotateY(0deg); }
+.card-front { transform: rotateY(180deg); }
+
+.tarot-card.flipped .card-back { transform: rotateY(-180deg); }
+.tarot-card.flipped .card-front { transform: rotateY(0deg); }
+
+.tarot-card.reversed-display .card-front svg {
+  transform: rotate(180deg);
+}
+
+/* ===== 结果面板 ===== */
+.results-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.results-panel.hidden { display: none; }
+
+.results-panel h2 {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.card-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.detail-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.detail-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-card h3 {
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.orient-badge {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.orient-badge.upright {
+  background: rgba(39, 174, 96, 0.2);
+  color: var(--success);
+  border: 1px solid rgba(39, 174, 96, 0.4);
+}
+
+.orient-badge.reversed {
+  background: rgba(192, 57, 43, 0.2);
+  color: var(--danger);
+  border: 1px solid rgba(192, 57, 43, 0.4);
+}
+
+.position-focus {
+  font-size: 0.8rem;
+  color: var(--purple-light);
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.keyword-tag {
+  font-size: 0.72rem;
+  background: rgba(201, 162, 39, 0.15);
+  color: var(--gold-light);
+  border: 1px solid rgba(201, 162, 39, 0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+}
+
+.meaning-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.full-interpretation {
+  border-top: 1px solid var(--border);
+  padding-top: 0.8rem;
+}
+
+.full-interpretation summary {
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+.full-interpretation summary:hover { color: var(--gold); }
+
+#interpretation {
+  margin-top: 0.8rem;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  background: var(--bg-elevated);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+/* ===== 历史面板 ===== */
+.history-panel {
+  position: fixed;
+  top: 0;
+  right: -380px;
+  width: 360px;
+  height: 100vh;
+  background: var(--bg-card);
+  border-left: 1px solid var(--border);
+  z-index: 1000;
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 24px rgba(0,0,0,0.4);
+}
+
+.history-panel.open { right: 0; }
+
+.history-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.history-header-bar h2 {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+.history-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.history-item {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8rem;
+  transition: border-color 0.2s;
+}
+
+.history-item:hover { border-color: var(--purple-light); }
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.history-header time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.history-spread {
+  font-size: 0.85rem;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.history-question {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 0.3rem;
+}
+
+.history-cards {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 0.4rem;
+}
+
+.empty-history {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  padding: 2rem;
+}
+
+.history-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+
+.history-panel.open + .history-backdrop { display: block; }
+
+/* ===== 页脚 ===== */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  border-top: 1px solid var(--border);
+  margin-top: 1rem;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .history-btn {
+    position: static;
+    transform: none;
+    margin-top: 0.8rem;
+    display: inline-block;
+  }
+
+  .header-inner { display: flex; flex-direction: column; align-items: center; }
+
+  .card-table,
+  .spread-three,
+  .spread-relationship,
+  .spread-celtic,
+  .spread-single {
+    padding-left: 0;
+    padding-top: 180px;
+  }
+
+  .deck-zone {
+    left: 50%;
+    top: 1.5rem;
+    transform: translateX(-50%);
+  }
+
+  .table-section { min-height: 500px; }
+
+  .spread-celtic {
+    grid-template-columns: repeat(3, var(--card-w));
+    max-width: 400px;
+  }
+
+  .spread-celtic .tarot-card-wrapper:nth-child(1) { grid-column: 1; grid-row: 2; }
+  .spread-celtic .tarot-card-wrapper:nth-child(2) { grid-column: 2; grid-row: 2; }
+  .spread-celtic .tarot-card-wrapper:nth-child(3) { grid-column: 1; grid-row: 3; }
+  .spread-celtic .tarot-card-wrapper:nth-child(4) { grid-column: 1; grid-row: 1; }
+  .spread-celtic .tarot-card-wrapper:nth-child(5) { grid-column: 2; grid-row: 1; }
+  .spread-celtic .tarot-card-wrapper:nth-child(6) { grid-column: 2; grid-row: 3; }
+  .spread-celtic .tarot-card-wrapper:nth-child(7) { grid-column: 3; grid-row: 3; }
+  .spread-celtic .tarot-card-wrapper:nth-child(8) { grid-column: 3; grid-row: 2; }
+  .spread-celtic .tarot-card-wrapper:nth-child(9) { grid-column: 3; grid-row: 1; }
+  .spread-celtic .tarot-card-wrapper:nth-child(10) { grid-column: 2; grid-row: 4; }
+
+  :root {
+    --card-w: 80px;
+    --card-h: 126px;
+  }
+}
+
+@media (max-width: 480px) {
+  .spread-grid { grid-template-columns: 1fr; }
+  .actions { flex-direction: column; }
+  .disclaimer { font-size: 0.75rem; padding: 0.5rem 1rem; }
+  .history-panel { width: 100%; right: -100%; }
+}

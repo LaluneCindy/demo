@@ -1,0 +1,1467 @@
+{
+  "version": "1.0",
+  "deck": "Rider-Waite-Smith",
+  "totalCards": 78,
+  "cards": [
+    {
+      "id": "major_0",
+      "name": "愚者",
+      "nameEn": "The Fool",
+      "arcana": "major",
+      "number": 0,
+      "symbol": "♈",
+      "color": "#6B4C9A",
+      "keywords": {
+        "upright": ["新开始", "自由", "冒险", "纯真"],
+        "reversed": ["鲁莽", "冒险", "天真", "风险"]
+      },
+      "meaning": {
+        "upright": "代表新的开始与无限可能，鼓励你以开放的心态踏上未知旅程。",
+        "reversed": "暗示缺乏计划或过于冲动，需要更谨慎地评估风险。"
+      },
+      "image": "assets/cards/major_0.svg"
+    },
+    {
+      "id": "major_1",
+      "name": "魔术师",
+      "nameEn": "The Magician",
+      "arcana": "major",
+      "number": 1,
+      "symbol": "☿",
+      "color": "#C0392B",
+      "keywords": {
+        "upright": ["意志力", "创造", "技能", "专注"],
+        "reversed": ["欺骗", "操纵", "才能浪费", "混乱"]
+      },
+      "meaning": {
+        "upright": "你拥有实现目标所需的一切资源与能力，关键在于专注与行动。",
+        "reversed": "可能滥用能力或缺乏方向，需警惕自我欺骗与资源浪费。"
+      },
+      "image": "assets/cards/major_1.svg"
+    },
+    {
+      "id": "major_2",
+      "name": "女祭司",
+      "nameEn": "The High Priestess",
+      "arcana": "major",
+      "number": 2,
+      "symbol": "☽",
+      "color": "#2C3E50",
+      "keywords": {
+        "upright": ["直觉", "神秘", "内在智慧", "潜意识"],
+        "reversed": ["秘密", "压抑", "断联", "表面"]
+      },
+      "meaning": {
+        "upright": "倾听内在声音，答案隐藏在直觉与潜意识深处。",
+        "reversed": "忽视直觉或信息被隐藏，需深入探索被压抑的感受。"
+      },
+      "image": "assets/cards/major_2.svg"
+    },
+    {
+      "id": "major_3",
+      "name": "女皇",
+      "nameEn": "The Empress",
+      "arcana": "major",
+      "number": 3,
+      "symbol": "♀",
+      "color": "#27AE60",
+      "keywords": {
+        "upright": ["丰饶", "滋养", "自然", "创造"],
+        "reversed": ["依赖", "空虚", "创造力受阻", "过度保护"]
+      },
+      "meaning": {
+        "upright": "象征丰盛、创造力与母性关怀，是孕育与成长的时期。",
+        "reversed": "可能感到创造力枯竭或过度依赖他人，需找回自我滋养。"
+      },
+      "image": "assets/cards/major_3.svg"
+    },
+    {
+      "id": "major_4",
+      "name": "皇帝",
+      "nameEn": "The Emperor",
+      "arcana": "major",
+      "number": 4,
+      "symbol": "♂",
+      "color": "#8E44AD",
+      "keywords": {
+        "upright": ["权威", "结构", "稳定", "领导"],
+        "reversed": ["专制", "僵化", "控制欲", "缺乏纪律"]
+      },
+      "meaning": {
+        "upright": "代表秩序、规则与稳定领导力，适合建立结构与规划。",
+        "reversed": "过度控制或僵化思维可能阻碍进展，需适度灵活。"
+      },
+      "image": "assets/cards/major_4.svg"
+    },
+    {
+      "id": "major_5",
+      "name": "教皇",
+      "nameEn": "The Hierophant",
+      "arcana": "major",
+      "number": 5,
+      "symbol": "♃",
+      "color": "#D4AC0D",
+      "keywords": {
+        "upright": ["传统", "信仰", "教导", "仪式"],
+        "reversed": ["反叛", "非传统", "限制", "教条"]
+      },
+      "meaning": {
+        "upright": "寻求传统智慧、导师指引或精神层面的归属与规范。",
+        "reversed": "挑战既有信念或感到被传统束缚，需找到个人真理。"
+      },
+      "image": "assets/cards/major_5.svg"
+    },
+    {
+      "id": "major_6",
+      "name": "恋人",
+      "nameEn": "The Lovers",
+      "arcana": "major",
+      "number": 6,
+      "symbol": "♊",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["爱情", "选择", "和谐", "价值观"],
+        "reversed": ["失衡", "错误选择", "冲突", "分离"]
+      },
+      "meaning": {
+        "upright": "关乎重要选择与关系和谐，需依内心价值观做决定。",
+        "reversed": "关系失衡或面临艰难抉择，可能因价值观冲突而困扰。"
+      },
+      "image": "assets/cards/major_6.svg"
+    },
+    {
+      "id": "major_7",
+      "name": "战车",
+      "nameEn": "The Chariot",
+      "arcana": "major",
+      "number": 7,
+      "symbol": "♋",
+      "color": "#1ABC9C",
+      "keywords": {
+        "upright": ["胜利", "意志力", "决心", "前进"],
+        "reversed": ["失控", "侵略", "方向不明", "障碍"]
+      },
+      "meaning": {
+        "upright": "以坚定意志克服障碍，朝着目标全速前进。",
+        "reversed": "缺乏方向或情绪失控，需重新掌控局面与节奏。"
+      },
+      "image": "assets/cards/major_7.svg"
+    },
+    {
+      "id": "major_8",
+      "name": "力量",
+      "nameEn": "Strength",
+      "arcana": "major",
+      "number": 8,
+      "symbol": "♌",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["勇气", "耐心", "内在力量", "慈悲"],
+        "reversed": ["自我怀疑", "软弱", "恐惧", "失控"]
+      },
+      "meaning": {
+        "upright": "以温柔而坚定的内在力量驯服挑战，勇气来自内心。",
+        "reversed": "自我怀疑或情绪爆发，需培养耐心与自信。"
+      },
+      "image": "assets/cards/major_8.svg"
+    },
+    {
+      "id": "major_9",
+      "name": "隐者",
+      "nameEn": "The Hermit",
+      "arcana": "major",
+      "number": 9,
+      "symbol": "♍",
+      "color": "#566573",
+      "keywords": {
+        "upright": ["内省", "独处", "智慧", "指引"],
+        "reversed": ["孤立", "退缩", "拒绝帮助", "迷失"]
+      },
+      "meaning": {
+        "upright": "退居幕后寻求内在真理，独处带来深刻洞见。",
+        "reversed": "过度孤立或拒绝外界帮助，可能陷入孤独与迷失。"
+      },
+      "image": "assets/cards/major_9.svg"
+    },
+    {
+      "id": "major_10",
+      "name": "命运之轮",
+      "nameEn": "Wheel of Fortune",
+      "arcana": "major",
+      "number": 10,
+      "symbol": "♃",
+      "color": "#9B59B6",
+      "keywords": {
+        "upright": ["转变", "周期", "命运", "机遇"],
+        "reversed": ["厄运", "抗拒变化", "坏运气", "停滞"]
+      },
+      "meaning": {
+        "upright": "命运转折即将到来，顺应周期变化把握机遇。",
+        "reversed": "抗拒改变或感到运势下滑，需接受无常并调整策略。"
+      },
+      "image": "assets/cards/major_10.svg"
+    },
+    {
+      "id": "major_11",
+      "name": "正义",
+      "nameEn": "Justice",
+      "arcana": "major",
+      "number": 11,
+      "symbol": "♎",
+      "color": "#2980B9",
+      "keywords": {
+        "upright": ["公平", "真相", "因果", "责任"],
+        "reversed": ["不公", "偏见", "逃避责任", "不诚实"]
+      },
+      "meaning": {
+        "upright": "强调公平、诚实与承担后果，真相终将显现。",
+        "reversed": "可能遭遇不公或自身逃避责任，需面对真相。"
+      },
+      "image": "assets/cards/major_11.svg"
+    },
+    {
+      "id": "major_12",
+      "name": "倒吊人",
+      "nameEn": "The Hanged Man",
+      "arcana": "major",
+      "number": 12,
+      "symbol": "♆",
+      "color": "#1F618D",
+      "keywords": {
+        "upright": ["牺牲", "等待", "新视角", "放下"],
+        "reversed": ["拖延", "无谓牺牲", "抗拒", "停滞"]
+      },
+      "meaning": {
+        "upright": "暂停行动以换取新视角，有时放下才能前进。",
+        "reversed": "无意义的等待或抗拒必要的改变，需重新评估。"
+      },
+      "image": "assets/cards/major_12.svg"
+    },
+    {
+      "id": "major_13",
+      "name": "死神",
+      "nameEn": "Death",
+      "arcana": "major",
+      "number": 13,
+      "symbol": "♏",
+      "color": "#17202A",
+      "keywords": {
+        "upright": ["结束", "转变", "重生", "释放"],
+        "reversed": ["抗拒改变", "停滞", "恐惧", "拖延"]
+      },
+      "meaning": {
+        "upright": "象征旧阶段的结束与新生的开始，拥抱转变。",
+        "reversed": "抗拒必要的结束，恐惧改变导致停滞不前。"
+      },
+      "image": "assets/cards/major_13.svg"
+    },
+    {
+      "id": "major_14",
+      "name": "节制",
+      "nameEn": "Temperance",
+      "arcana": "major",
+      "number": 14,
+      "symbol": "♐",
+      "color": "#48C9B0",
+      "keywords": {
+        "upright": ["平衡", "调和", "耐心", "节制"],
+        "reversed": ["失衡", "极端", "冲突", "过度"]
+      },
+      "meaning": {
+        "upright": "寻求中庸与和谐，以耐心调和对立力量。",
+        "reversed": "生活失衡或走向极端，需找回内在和谐。"
+      },
+      "image": "assets/cards/major_14.svg"
+    },
+    {
+      "id": "major_15",
+      "name": "恶魔",
+      "nameEn": "The Devil",
+      "arcana": "major",
+      "number": 15,
+      "symbol": "♑",
+      "color": "#641E16",
+      "keywords": {
+        "upright": ["束缚", "欲望", "物质", "成瘾"],
+        "reversed": ["释放", "觉醒", "打破枷锁", "自由"]
+      },
+      "meaning": {
+        "upright": "警示被欲望、习惯或恐惧所束缚，需认清枷锁。",
+        "reversed": "正在打破束缚或觉醒，有机会重获自由。"
+      },
+      "image": "assets/cards/major_15.svg"
+    },
+    {
+      "id": "major_16",
+      "name": "塔",
+      "nameEn": "The Tower",
+      "arcana": "major",
+      "number": 16,
+      "symbol": "♒",
+      "color": "#CB4335",
+      "keywords": {
+        "upright": ["突变", "崩塌", "启示", "解放"],
+        "reversed": ["避免灾难", "恐惧改变", "延迟", "创伤"]
+      },
+      "meaning": {
+        "upright": "突然的颠覆带来真相揭露，旧结构崩塌后方能重建。",
+        "reversed": "正在避免或延迟必要的改变，或从创伤中恢复。"
+      },
+      "image": "assets/cards/major_16.svg"
+    },
+    {
+      "id": "major_17",
+      "name": "星星",
+      "nameEn": "The Star",
+      "arcana": "major",
+      "number": 17,
+      "symbol": "♒",
+      "color": "#5DADE2",
+      "keywords": {
+        "upright": ["希望", "灵感", "疗愈", "信念"],
+        "reversed": ["绝望", "缺乏信心", "断联", "悲观"]
+      },
+      "meaning": {
+        "upright": "希望与疗愈之光，保持信念并追随灵感。",
+        "reversed": "信心不足或感到疏离，需重新点燃希望。"
+      },
+      "image": "assets/cards/major_17.svg"
+    },
+    {
+      "id": "major_18",
+      "name": "月亮",
+      "nameEn": "The Moon",
+      "arcana": "major",
+      "number": 18,
+      "symbol": "♓",
+      "color": "#7D3C98",
+      "keywords": {
+        "upright": ["幻觉", "恐惧", "潜意识", "直觉"],
+        "reversed": ["释放恐惧", "清晰", "真相浮现", "平静"]
+      },
+      "meaning": {
+        "upright": "迷雾笼罩，恐惧与幻觉干扰判断，需信任直觉穿越未知。",
+        "reversed": "迷雾渐散，恐惧减轻，真相开始浮现。"
+      },
+      "image": "assets/cards/major_18.svg"
+    },
+    {
+      "id": "major_19",
+      "name": "太阳",
+      "nameEn": "The Sun",
+      "arcana": "major",
+      "number": 19,
+      "symbol": "☉",
+      "color": "#F1C40F",
+      "keywords": {
+        "upright": ["成功", "喜悦", "活力", "清晰"],
+        "reversed": ["暂时挫折", "过度乐观", "延迟成功", "内在孩童"]
+      },
+      "meaning": {
+        "upright": "光明、成功与纯粹喜悦，一切清晰而充满正能量。",
+        "reversed": "成功延迟或需找回内在孩童般的纯真与快乐。"
+      },
+      "image": "assets/cards/major_19.svg"
+    },
+    {
+      "id": "major_20",
+      "name": "审判",
+      "nameEn": "Judgement",
+      "arcana": "major",
+      "number": 20,
+      "symbol": "♇",
+      "color": "#E67E22",
+      "keywords": {
+        "upright": ["觉醒", "召唤", "重生", "评估"],
+        "reversed": ["自我怀疑", "拒绝召唤", "缺乏自我意识", "内疚"]
+      },
+      "meaning": {
+        "upright": "灵魂觉醒与重要评估，回应更高召唤并重生。",
+        "reversed": "拒绝内在召唤或沉溺于内疚，需完成自我评估。"
+      },
+      "image": "assets/cards/major_20.svg"
+    },
+    {
+      "id": "major_21",
+      "name": "世界",
+      "nameEn": "The World",
+      "arcana": "major",
+      "number": 21,
+      "symbol": "♄",
+      "color": "#2ECC71",
+      "keywords": {
+        "upright": ["完成", "成就", "整合", "旅程终点"],
+        "reversed": ["未完成", "延迟", "缺乏闭环", "走捷径"]
+      },
+      "meaning": {
+        "upright": "周期圆满达成，成就与整合，旅程告一段落。",
+        "reversed": "接近完成却仍有缺口，或走捷径导致无法真正闭环。"
+      },
+      "image": "assets/cards/major_21.svg"
+    },
+    {
+      "id": "wands_1",
+      "name": "权杖王牌",
+      "nameEn": "Ace of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 1,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["新机会", "潜力", "开始"],
+        "reversed": ["错失机会", "延迟", "潜力未发"]
+      },
+      "meaning": {
+        "upright": "权杖王牌正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖王牌逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_1.svg"
+    },
+    {
+      "id": "wands_2",
+      "name": "权杖二",
+      "nameEn": "Two of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 2,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["平衡", "选择", "伙伴关系"],
+        "reversed": ["失衡", "冲突", "分离"]
+      },
+      "meaning": {
+        "upright": "权杖二正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖二逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_2.svg"
+    },
+    {
+      "id": "wands_3",
+      "name": "权杖三",
+      "nameEn": "Three of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 3,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["成长", "合作", "扩展"],
+        "reversed": ["延迟", "缺乏合作", "孤立"]
+      },
+      "meaning": {
+        "upright": "权杖三正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖三逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_3.svg"
+    },
+    {
+      "id": "wands_4",
+      "name": "权杖四",
+      "nameEn": "Four of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 4,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["稳定", "休息", "基础"],
+        "reversed": ["停滞", "不安", "缺乏基础"]
+      },
+      "meaning": {
+        "upright": "权杖四正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖四逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_4.svg"
+    },
+    {
+      "id": "wands_5",
+      "name": "权杖五",
+      "nameEn": "Five of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 5,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["冲突", "挑战", "变化"],
+        "reversed": ["和解", "恢复", "结束冲突"]
+      },
+      "meaning": {
+        "upright": "权杖五正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖五逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_5.svg"
+    },
+    {
+      "id": "wands_6",
+      "name": "权杖六",
+      "nameEn": "Six of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 6,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["和谐", "胜利", "分享"],
+        "reversed": ["自私", "不平衡", "延迟回报"]
+      },
+      "meaning": {
+        "upright": "权杖六正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖六逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_6.svg"
+    },
+    {
+      "id": "wands_7",
+      "name": "权杖七",
+      "nameEn": "Seven of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 7,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["评估", "坚持", "策略"],
+        "reversed": ["放弃", "缺乏方向", "欺骗"]
+      },
+      "meaning": {
+        "upright": "权杖七正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖七逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_7.svg"
+    },
+    {
+      "id": "wands_8",
+      "name": "权杖八",
+      "nameEn": "Eight of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 8,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["行动", "速度", "进展"],
+        "reversed": ["延迟", "挫折", "缺乏进展"]
+      },
+      "meaning": {
+        "upright": "权杖八正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖八逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_8.svg"
+    },
+    {
+      "id": "wands_9",
+      "name": "权杖九",
+      "nameEn": "Nine of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 9,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["接近完成", "坚韧", "独立"],
+        "reversed": ["焦虑", "负担", "接近极限"]
+      },
+      "meaning": {
+        "upright": "权杖九正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖九逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_9.svg"
+    },
+    {
+      "id": "wands_10",
+      "name": "权杖十",
+      "nameEn": "Ten of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "number": 10,
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["完成", "负担", "巅峰"],
+        "reversed": ["释放负担", "结束", "新开始"]
+      },
+      "meaning": {
+        "upright": "权杖十正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖十逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_10.svg"
+    },
+    {
+      "id": "wands_page",
+      "name": "权杖侍从",
+      "nameEn": "Page of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "page",
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["消息", "探索", "年轻活力"],
+        "reversed": ["坏消息", "不成熟", "拖延"]
+      },
+      "meaning": {
+        "upright": "权杖侍从正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖侍从逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_page.svg"
+    },
+    {
+      "id": "wands_knight",
+      "name": "权杖骑士",
+      "nameEn": "Knight of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "knight",
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["行动", "冒险", "追求"],
+        "reversed": ["冲动", "延迟", "挫折"]
+      },
+      "meaning": {
+        "upright": "权杖骑士正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖骑士逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_knight.svg"
+    },
+    {
+      "id": "wands_queen",
+      "name": "权杖王后",
+      "nameEn": "Queen of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "queen",
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["滋养", "直觉", "内在力量"],
+        "reversed": ["依赖", "不安全感", "情绪不稳"]
+      },
+      "meaning": {
+        "upright": "权杖王后正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖王后逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_queen.svg"
+    },
+    {
+      "id": "wands_king",
+      "name": "权杖国王",
+      "nameEn": "King of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "king",
+      "symbol": "🔥",
+      "color": "#E74C3C",
+      "keywords": {
+        "upright": ["权威", "精通", "领导力"],
+        "reversed": ["专制", "僵化", "滥用权力"]
+      },
+      "meaning": {
+        "upright": "权杖国王正位：与行动力、热情及创造性追求相关。",
+        "reversed": "权杖国王逆位：热情受阻或行动方向需调整。"
+      },
+      "image": "assets/cards/wands_king.svg"
+    },
+    {
+      "id": "cups_1",
+      "name": "圣杯王牌",
+      "nameEn": "Ace of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 1,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["新机会", "潜力", "开始"],
+        "reversed": ["错失机会", "延迟", "潜力未发"]
+      },
+      "meaning": {
+        "upright": "圣杯王牌正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯王牌逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_1.svg"
+    },
+    {
+      "id": "cups_2",
+      "name": "圣杯二",
+      "nameEn": "Two of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 2,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["平衡", "选择", "伙伴关系"],
+        "reversed": ["失衡", "冲突", "分离"]
+      },
+      "meaning": {
+        "upright": "圣杯二正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯二逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_2.svg"
+    },
+    {
+      "id": "cups_3",
+      "name": "圣杯三",
+      "nameEn": "Three of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 3,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["成长", "合作", "扩展"],
+        "reversed": ["延迟", "缺乏合作", "孤立"]
+      },
+      "meaning": {
+        "upright": "圣杯三正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯三逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_3.svg"
+    },
+    {
+      "id": "cups_4",
+      "name": "圣杯四",
+      "nameEn": "Four of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 4,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["稳定", "休息", "基础"],
+        "reversed": ["停滞", "不安", "缺乏基础"]
+      },
+      "meaning": {
+        "upright": "圣杯四正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯四逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_4.svg"
+    },
+    {
+      "id": "cups_5",
+      "name": "圣杯五",
+      "nameEn": "Five of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 5,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["冲突", "挑战", "变化"],
+        "reversed": ["和解", "恢复", "结束冲突"]
+      },
+      "meaning": {
+        "upright": "圣杯五正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯五逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_5.svg"
+    },
+    {
+      "id": "cups_6",
+      "name": "圣杯六",
+      "nameEn": "Six of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 6,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["和谐", "胜利", "分享"],
+        "reversed": ["自私", "不平衡", "延迟回报"]
+      },
+      "meaning": {
+        "upright": "圣杯六正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯六逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_6.svg"
+    },
+    {
+      "id": "cups_7",
+      "name": "圣杯七",
+      "nameEn": "Seven of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 7,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["评估", "坚持", "策略"],
+        "reversed": ["放弃", "缺乏方向", "欺骗"]
+      },
+      "meaning": {
+        "upright": "圣杯七正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯七逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_7.svg"
+    },
+    {
+      "id": "cups_8",
+      "name": "圣杯八",
+      "nameEn": "Eight of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 8,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["行动", "速度", "进展"],
+        "reversed": ["延迟", "挫折", "缺乏进展"]
+      },
+      "meaning": {
+        "upright": "圣杯八正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯八逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_8.svg"
+    },
+    {
+      "id": "cups_9",
+      "name": "圣杯九",
+      "nameEn": "Nine of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 9,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["接近完成", "坚韧", "独立"],
+        "reversed": ["焦虑", "负担", "接近极限"]
+      },
+      "meaning": {
+        "upright": "圣杯九正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯九逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_9.svg"
+    },
+    {
+      "id": "cups_10",
+      "name": "圣杯十",
+      "nameEn": "Ten of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "number": 10,
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["完成", "负担", "巅峰"],
+        "reversed": ["释放负担", "结束", "新开始"]
+      },
+      "meaning": {
+        "upright": "圣杯十正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯十逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_10.svg"
+    },
+    {
+      "id": "cups_page",
+      "name": "圣杯侍从",
+      "nameEn": "Page of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "page",
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["消息", "探索", "年轻活力"],
+        "reversed": ["坏消息", "不成熟", "拖延"]
+      },
+      "meaning": {
+        "upright": "圣杯侍从正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯侍从逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_page.svg"
+    },
+    {
+      "id": "cups_knight",
+      "name": "圣杯骑士",
+      "nameEn": "Knight of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "knight",
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["行动", "冒险", "追求"],
+        "reversed": ["冲动", "延迟", "挫折"]
+      },
+      "meaning": {
+        "upright": "圣杯骑士正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯骑士逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_knight.svg"
+    },
+    {
+      "id": "cups_queen",
+      "name": "圣杯王后",
+      "nameEn": "Queen of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "queen",
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["滋养", "直觉", "内在力量"],
+        "reversed": ["依赖", "不安全感", "情绪不稳"]
+      },
+      "meaning": {
+        "upright": "圣杯王后正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯王后逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_queen.svg"
+    },
+    {
+      "id": "cups_king",
+      "name": "圣杯国王",
+      "nameEn": "King of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "king",
+      "symbol": "💧",
+      "color": "#3498DB",
+      "keywords": {
+        "upright": ["权威", "精通", "领导力"],
+        "reversed": ["专制", "僵化", "滥用权力"]
+      },
+      "meaning": {
+        "upright": "圣杯国王正位：关乎情感、关系与内心世界的流动。",
+        "reversed": "圣杯国王逆位：情感失衡或内心需求被忽视。"
+      },
+      "image": "assets/cards/cups_king.svg"
+    },
+    {
+      "id": "swords_1",
+      "name": "宝剑王牌",
+      "nameEn": "Ace of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 1,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["新机会", "潜力", "开始"],
+        "reversed": ["错失机会", "延迟", "潜力未发"]
+      },
+      "meaning": {
+        "upright": "宝剑王牌正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑王牌逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_1.svg"
+    },
+    {
+      "id": "swords_2",
+      "name": "宝剑二",
+      "nameEn": "Two of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 2,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["平衡", "选择", "伙伴关系"],
+        "reversed": ["失衡", "冲突", "分离"]
+      },
+      "meaning": {
+        "upright": "宝剑二正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑二逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_2.svg"
+    },
+    {
+      "id": "swords_3",
+      "name": "宝剑三",
+      "nameEn": "Three of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 3,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["成长", "合作", "扩展"],
+        "reversed": ["延迟", "缺乏合作", "孤立"]
+      },
+      "meaning": {
+        "upright": "宝剑三正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑三逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_3.svg"
+    },
+    {
+      "id": "swords_4",
+      "name": "宝剑四",
+      "nameEn": "Four of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["稳定", "休息", "基础"],
+        "reversed": ["停滞", "不安", "缺乏基础"]
+      },
+      "meaning": {
+        "upright": "宝剑四正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑四逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_4.svg"
+    },
+    {
+      "id": "swords_5",
+      "name": "宝剑五",
+      "nameEn": "Five of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 5,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["冲突", "挑战", "变化"],
+        "reversed": ["和解", "恢复", "结束冲突"]
+      },
+      "meaning": {
+        "upright": "宝剑五正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑五逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_5.svg"
+    },
+    {
+      "id": "swords_6",
+      "name": "宝剑六",
+      "nameEn": "Six of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 6,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["和谐", "胜利", "分享"],
+        "reversed": ["自私", "不平衡", "延迟回报"]
+      },
+      "meaning": {
+        "upright": "宝剑六正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑六逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_6.svg"
+    },
+    {
+      "id": "swords_7",
+      "name": "宝剑七",
+      "nameEn": "Seven of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 7,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["评估", "坚持", "策略"],
+        "reversed": ["放弃", "缺乏方向", "欺骗"]
+      },
+      "meaning": {
+        "upright": "宝剑七正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑七逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_7.svg"
+    },
+    {
+      "id": "swords_8",
+      "name": "宝剑八",
+      "nameEn": "Eight of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 8,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["行动", "速度", "进展"],
+        "reversed": ["延迟", "挫折", "缺乏进展"]
+      },
+      "meaning": {
+        "upright": "宝剑八正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑八逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_8.svg"
+    },
+    {
+      "id": "swords_9",
+      "name": "宝剑九",
+      "nameEn": "Nine of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 9,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["接近完成", "坚韧", "独立"],
+        "reversed": ["焦虑", "负担", "接近极限"]
+      },
+      "meaning": {
+        "upright": "宝剑九正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑九逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_9.svg"
+    },
+    {
+      "id": "swords_10",
+      "name": "宝剑十",
+      "nameEn": "Ten of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 10,
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["完成", "负担", "巅峰"],
+        "reversed": ["释放负担", "结束", "新开始"]
+      },
+      "meaning": {
+        "upright": "宝剑十正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑十逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_10.svg"
+    },
+    {
+      "id": "swords_page",
+      "name": "宝剑侍从",
+      "nameEn": "Page of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "page",
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["消息", "探索", "年轻活力"],
+        "reversed": ["坏消息", "不成熟", "拖延"]
+      },
+      "meaning": {
+        "upright": "宝剑侍从正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑侍从逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_page.svg"
+    },
+    {
+      "id": "swords_knight",
+      "name": "宝剑骑士",
+      "nameEn": "Knight of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "knight",
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["行动", "冒险", "追求"],
+        "reversed": ["冲动", "延迟", "挫折"]
+      },
+      "meaning": {
+        "upright": "宝剑骑士正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑骑士逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_knight.svg"
+    },
+    {
+      "id": "swords_queen",
+      "name": "宝剑王后",
+      "nameEn": "Queen of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "queen",
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["滋养", "直觉", "内在力量"],
+        "reversed": ["依赖", "不安全感", "情绪不稳"]
+      },
+      "meaning": {
+        "upright": "宝剑王后正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑王后逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_queen.svg"
+    },
+    {
+      "id": "swords_king",
+      "name": "宝剑国王",
+      "nameEn": "King of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "king",
+      "symbol": "🌬",
+      "color": "#95A5A6",
+      "keywords": {
+        "upright": ["权威", "精通", "领导力"],
+        "reversed": ["专制", "僵化", "滥用权力"]
+      },
+      "meaning": {
+        "upright": "宝剑国王正位：涉及思维、决策与沟通中的挑战。",
+        "reversed": "宝剑国王逆位：思维混乱或冲突需要化解。"
+      },
+      "image": "assets/cards/swords_king.svg"
+    },
+    {
+      "id": "pentacles_1",
+      "name": "星币王牌",
+      "nameEn": "Ace of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 1,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["新机会", "潜力", "开始"],
+        "reversed": ["错失机会", "延迟", "潜力未发"]
+      },
+      "meaning": {
+        "upright": "星币王牌正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币王牌逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_1.svg"
+    },
+    {
+      "id": "pentacles_2",
+      "name": "星币二",
+      "nameEn": "Two of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 2,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["平衡", "选择", "伙伴关系"],
+        "reversed": ["失衡", "冲突", "分离"]
+      },
+      "meaning": {
+        "upright": "星币二正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币二逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_2.svg"
+    },
+    {
+      "id": "pentacles_3",
+      "name": "星币三",
+      "nameEn": "Three of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 3,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["成长", "合作", "扩展"],
+        "reversed": ["延迟", "缺乏合作", "孤立"]
+      },
+      "meaning": {
+        "upright": "星币三正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币三逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_3.svg"
+    },
+    {
+      "id": "pentacles_4",
+      "name": "星币四",
+      "nameEn": "Four of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 4,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["稳定", "休息", "基础"],
+        "reversed": ["停滞", "不安", "缺乏基础"]
+      },
+      "meaning": {
+        "upright": "星币四正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币四逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_4.svg"
+    },
+    {
+      "id": "pentacles_5",
+      "name": "星币五",
+      "nameEn": "Five of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 5,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["冲突", "挑战", "变化"],
+        "reversed": ["和解", "恢复", "结束冲突"]
+      },
+      "meaning": {
+        "upright": "星币五正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币五逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_5.svg"
+    },
+    {
+      "id": "pentacles_6",
+      "name": "星币六",
+      "nameEn": "Six of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 6,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["和谐", "胜利", "分享"],
+        "reversed": ["自私", "不平衡", "延迟回报"]
+      },
+      "meaning": {
+        "upright": "星币六正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币六逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_6.svg"
+    },
+    {
+      "id": "pentacles_7",
+      "name": "星币七",
+      "nameEn": "Seven of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 7,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["评估", "坚持", "策略"],
+        "reversed": ["放弃", "缺乏方向", "欺骗"]
+      },
+      "meaning": {
+        "upright": "星币七正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币七逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_7.svg"
+    },
+    {
+      "id": "pentacles_8",
+      "name": "星币八",
+      "nameEn": "Eight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["行动", "速度", "进展"],
+        "reversed": ["延迟", "挫折", "缺乏进展"]
+      },
+      "meaning": {
+        "upright": "星币八正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币八逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_8.svg"
+    },
+    {
+      "id": "pentacles_9",
+      "name": "星币九",
+      "nameEn": "Nine of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 9,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["接近完成", "坚韧", "独立"],
+        "reversed": ["焦虑", "负担", "接近极限"]
+      },
+      "meaning": {
+        "upright": "星币九正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币九逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_9.svg"
+    },
+    {
+      "id": "pentacles_10",
+      "name": "星币十",
+      "nameEn": "Ten of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 10,
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["完成", "负担", "巅峰"],
+        "reversed": ["释放负担", "结束", "新开始"]
+      },
+      "meaning": {
+        "upright": "星币十正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币十逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_10.svg"
+    },
+    {
+      "id": "pentacles_page",
+      "name": "星币侍从",
+      "nameEn": "Page of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "page",
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["消息", "探索", "年轻活力"],
+        "reversed": ["坏消息", "不成熟", "拖延"]
+      },
+      "meaning": {
+        "upright": "星币侍从正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币侍从逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_page.svg"
+    },
+    {
+      "id": "pentacles_knight",
+      "name": "星币骑士",
+      "nameEn": "Knight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "knight",
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["行动", "冒险", "追求"],
+        "reversed": ["冲动", "延迟", "挫折"]
+      },
+      "meaning": {
+        "upright": "星币骑士正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币骑士逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_knight.svg"
+    },
+    {
+      "id": "pentacles_queen",
+      "name": "星币王后",
+      "nameEn": "Queen of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "queen",
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["滋养", "直觉", "内在力量"],
+        "reversed": ["依赖", "不安全感", "情绪不稳"]
+      },
+      "meaning": {
+        "upright": "星币王后正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币王后逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_queen.svg"
+    },
+    {
+      "id": "pentacles_king",
+      "name": "星币国王",
+      "nameEn": "King of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "king",
+      "symbol": "🌍",
+      "color": "#F39C12",
+      "keywords": {
+        "upright": ["权威", "精通", "领导力"],
+        "reversed": ["专制", "僵化", "滥用权力"]
+      },
+      "meaning": {
+        "upright": "星币国王正位：与物质资源、工作及实际成果相关。",
+        "reversed": "星币国王逆位：物质或健康方面需更多关注。"
+      },
+      "image": "assets/cards/pentacles_king.svg"
+    }
+  ]
+}

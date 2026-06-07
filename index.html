@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星语塔罗 — 在线塔罗牌占卜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 免责声明 -->
+  <aside class="disclaimer" role="note">
+    <span class="disclaimer-icon">✦</span>
+    <strong>娱乐用途声明：</strong>
+    本程序仅供娱乐与自我反思之用，不构成任何专业建议。请理性看待占卜结果，重要决策请咨询专业人士。
+  </aside>
+
+  <div id="loading" class="loading-overlay">
+    <div class="loading-spinner"></div>
+    <p>正在加载牌库…</p>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">
+        <span class="logo-symbol">☽</span>
+        星语塔罗
+      </h1>
+      <p class="tagline">78 张韦特塔罗 · 洗牌 · 牌阵 · 解读</p>
+      <button id="historyToggle" class="btn-secondary history-btn" aria-label="历史记录">
+        📜 历史记录
+      </button>
+    </div>
+  </header>
+
+  <main class="main-layout">
+    <!-- 左侧操作区 -->
+    <section class="control-panel">
+      <div class="panel-card">
+        <h2>提出你的问题</h2>
+        <textarea
+          id="question"
+          placeholder="在心中默念你的问题，然后输入于此（可选）…"
+          rows="3"
+          maxlength="500"
+        ></textarea>
+        <p class="hint">Ctrl + Enter 快速抽牌</p>
+      </div>
+
+      <div class="panel-card">
+        <h2>选择牌阵</h2>
+        <div class="spread-grid">
+          <button class="spread-btn active" data-spread="single">
+            <span class="spread-icon">🃏</span>
+            <span class="spread-name">单张牌</span>
+            <span class="spread-desc">当下指引</span>
+          </button>
+          <button class="spread-btn" data-spread="three">
+            <span class="spread-icon">⏳</span>
+            <span class="spread-name">三牌阵</span>
+            <span class="spread-desc">过去·现在·未来</span>
+          </button>
+          <button class="spread-btn" data-spread="relationship">
+            <span class="spread-icon">💞</span>
+            <span class="spread-name">关系牌阵</span>
+            <span class="spread-desc">5 张牌</span>
+          </button>
+          <button class="spread-btn" data-spread="celtic">
+            <span class="spread-icon">✧</span>
+            <span class="spread-name">凯尔特十字</span>
+            <span class="spread-desc">经典十牌阵</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel-card actions">
+        <button id="shuffleBtn" class="btn-secondary">
+          🔀 洗牌
+        </button>
+        <button id="drawBtn" class="btn-primary">
+          ✨ 开始抽牌
+        </button>
+      </div>
+
+      <p id="statusText" class="status-text">加载中…</p>
+    </section>
+
+    <!-- 右侧牌桌区 -->
+    <section class="reading-area">
+      <div class="table-section">
+        <div class="deck-zone">
+          <div id="deckArea" class="deck-area"></div>
+          <span class="deck-label">牌堆</span>
+        </div>
+        <div id="cardTable" class="card-table spread-single"></div>
+      </div>
+
+      <div id="results" class="results-panel hidden">
+        <h2>解读结果</h2>
+        <div id="cardDetails" class="card-details-grid"></div>
+        <details class="full-interpretation">
+          <summary>完整解读文本</summary>
+          <pre id="interpretation"></pre>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- 历史记录侧栏 -->
+  <aside id="historyPanel" class="history-panel">
+    <div class="history-header-bar">
+      <h2>历史记录</h2>
+      <button id="clearHistory" class="btn-text danger">清空全部</button>
+    </div>
+    <div id="historyList" class="history-list"></div>
+  </aside>
+  <div class="history-backdrop"></div>
+
+  <footer class="site-footer">
+    <p>星语塔罗 v1.0 · 78 张韦特塔罗牌库 · 数据存储于本地浏览器</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
